@@ -693,13 +693,23 @@ footer {
 }
 
 
-.footer-column a {
-    color: white;
-    font-size: 11px;
+.footer-content a {
+    font-size: 14px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #d1d9e5;
+    font-size: 14px;
+}
+
+.footer a{
+    color: #d1d9e5;
+    font-size: 14px;
 }
 
 .footer-column a:hover {
-    color: #b78aff;
+    color: white;
 }
 
 
