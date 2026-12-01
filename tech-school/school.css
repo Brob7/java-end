@@ -692,6 +692,17 @@ footer {
     margin-bottom: 15px;
 }
 
+
+.footer-column a {
+    color: white;
+    font-size: 11px;
+}
+
+.footer-column a:hover {
+    color: #b78aff;
+}
+
+
 .footer-content p {
     color: #d1d9e5;
     font-size: 14px;
