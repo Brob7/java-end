@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BREVLITH | Technology Store</title>
+
+    <link rel="stylesheet" href="e-commerce.css">
+</head>
+<body>
+
+    <!-- SIGNUP AND LOGIN PAGE -->
+    <section class="auth-page" id="authPage">
+
+        <div class="auth-left">
+
+            <div class="brand">
+                <span class="logo-mark">B</span>
+                <span class="brand-name">BREVLITH</span>
+            </div>
+
+            <div class="auth-message">
+                <p class="small-heading">WELCOME TO BREVLITH</p>
+
+                <h1>Technology for the way you live.</h1>
+
+                <p>
+                    Discover quality technology, explore new possibilities
+                    and find the devices that move you forward.
+                </p>
+
+                <div class="auth-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1511709268805-7e9042af9fdd?auto=format&fit=crop&w=900&q=85"
+                        alt="Modern smartphone"
+                    >
+                </div>
+
+                <div class="auth-bottom-text">
+                    <span>01</span>
+                    <span>Discover more. Experience better.</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="auth-right">
+
+            <div class="auth-form-container">
+
+                <div class="mobile-brand brand">
+                    <span class="logo-mark">B</span>
+                    <span class="brand-name">BREVLITH</span>
+                </div>
+
+                <div class="auth-heading">
+                    <p class="small-heading">YOUR NEXT UPGRADE STARTS HERE</p>
+                    <h2>Welcome</h2>
+                    <p>Sign in to your account or create a new one.</p>
+                </div>
+
+
+                <div class="auth-tabs">
+                    <button type="button" id="showSignup" class="auth-tab active">
+                        Create account
+                    </button>
+
+                    <button type="button" id="showLogin" class="auth-tab">
+                        Login
+                    </button>
+                </div>
+
+
+                <!-- SIGNUP FORM -->
+                <form id="signupForm">
+
+                    <div class="form-group">
+                        <label for="signupName">Full name</label>
+
+                        <input
+                            type="text"
+                            id="signupName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupEmail">Email address</label>
+
+                        <input
+                            type="email"
+                            id="signupEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+
+                        <input
+                            type="password"
+                            id="signupPassword"
+                            placeholder="Create a password"
+                            minlength="6"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="primary-button full-button">
+                        Create account
+                    </button>
+
+                    <p class="switch-text">
+                        Already have an account?
+                        <button type="button" id="loginLink">Login</button>
+                    </p>
+
+                </form>
+
+
+                <!-- LOGIN FORM -->
+                <form id="loginForm" hidden>
+
+                    <div class="form-group">
+                        <label for="loginEmail">Email address</label>
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="primary-button full-button">
+                        Login to BREVLITH
+                    </button>
+
+                    <p class="switch-text">
+                        New to BREVLITH?
+                        <button type="button" id="signupLink">Create account</button>
+                    </p>
+
+                </form>
+
+
+                <p id="authMessage" class="form-message"></p>
+
+                <p class="terms-text">
+                    By continuing, you agree to use BREVLITH responsibly.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- MAIN WEBSITE -->
+    <div id="storeApp" hidden>
+
+        <!-- NAVIGATION -->
+        <header class="topbar">
+
+            <button type="button" class="brand" data-page="shop">
+                <span class="logo-mark">B</span>
+                <span class="brand-name">BREVLITH</span>
+            </button>
+
+            <nav class="navigation">
+
+                <button type="button" class="nav-link active" data-page="shop">
+                    Shop
+                </button>
+
+                <button type="button" class="nav-link" data-page="dashboard">
+                    Dashboard
+                </button>
+
+                <button type="button" class="nav-link cart-link" data-page="cart">
+                    Cart
+                    <span id="cartCount" class="cart-count">0</span>
+                </button>
+
+            </nav>
+
+            <button type="button" id="logoutButton" class="logout-button">
+                Logout
+            </button>
+
+        </header>
+
+
+
+        <main>
+
+            <!-- PAGE 1: SHOP / PURCHASE PAGE -->
+            <section class="page shop-page" id="shopPage">
+
+                <div class="hero-section">
+
+                    <div class="hero-content">
+
+                        <p class="small-heading">EXPLORE THE BREVLITH COLLECTION</p>
+
+                        <h1>
+                            Good technology.
+                            <span>Better everyday.</span>
+                        </h1>
+
+                        <p>
+                            Discover carefully selected devices and accessories
+                            designed to keep you connected, productive and entertained.
+                        </p>
+
+                        <button type="button" id="exploreButton" class="primary-button">
+                            Explore products
+                            <span>→</span>
+                        </button>
+
+                    </div>
+
+
+                    <div class="hero-art">
+
+                        <div class="hero-circle"></div>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85"
+                            alt="Premium headphones"
+                            class="hero-product"
+                        >
+
+                        <div class="hero-label">
+                            <span>BREVLITH PICK</span>
+                            <strong>Upgrade your everyday.</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CATEGORY SECTION -->
+                <section class="products-section" id="products">
+
+                    <div class="section-heading">
+
+                        <div>
+                            <p class="small-heading">FIND YOUR NEXT DEVICE</p>
+                            <h2>Explore our collection</h2>
+                        </div>
+
+                        <input
+                            type="text"
+                            id="searchInput"
+                            class="search-input"
+                            placeholder="Search products..."
+                        >
+
+                    </div>
+
+
+                    <div class="category-list">
+
+                        <button type="button" class="category-btn active" data-category="All">
+                            All products
+                        </button>
+
+                        <button type="button" class="category-btn" data-category="Phones">
+                            Phones
+                        </button>
+
+                        <button type="button" class="category-btn" data-category="Laptops">
+                            Laptops
+                        </button>
+
+                        <button type="button" class="category-btn" data-category="Audio">
+                            Audio
+                        </button>
+
+                        <button type="button" class="category-btn" data-category="Wearables">
+                            Wearables
+                        </button>
+
+                        <button type="button" class="category-btn" data-category="Gaming">
+                            Gaming
+                        </button>
+
+                    </div>
+
+
+                    <div class="product-grid" id="productGrid">
+                        <!-- Products will be displayed here by JavaScript -->
+                    </div>
+
+                </section>
+
+            </section>
+
+
+
+
+            <!-- PAGE 2: USER DASHBOARD -->
+            <section class="page dashboard-page" id="dashboardPage" hidden>
+
+                <div class="dashboard-heading">
+
+                    <div>
+                        <p class="small-heading">YOUR BREVLITH ACCOUNT</p>
+                        <h1 id="dashboardGreeting">Welcome back.</h1>
+                        <p>Manage your account and keep track of your activity.</p>
+                    </div>
+
+                    <div class="dashboard-logo">
+                        <span class="logo-mark">B</span>
+                    </div>
+
+                </div>
+
+
+
+                <div class="dashboard-cards">
+
+                    <div class="dashboard-card">
+                        <span class="card-icon">▣</span>
+                        <p>Total orders</p>
+                        <h2 id="orderCount">0</h2>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <span class="card-icon">🛒</span>
+                        <p>Items in cart</p>
+                        <h2 id="dashboardCartCount">0</h2>
+                    </div>
+
+                    <div class="dashboard-card">
+                        <span class="card-icon">♡</span>
+                        <p>Account status</p>
+                        <h2 class="account-status">Active</h2>
+                    </div>
+
+                </div>
+
+
+
+                <div class="dashboard-content">
+
+                    <div class="dashboard-panel">
+
+                        <div class="panel-heading">
+                            <h2>Account information</h2>
+                        </div>
+
+                        <div class="profile-information">
+
+                            <div class="profile-avatar" id="profileAvatar">B</div>
+
+                            <div>
+                                <h3 id="dashboardName">Customer name</h3>
+                                <p id="dashboardEmail">customer@email.com</p>
+                            </div>
+
+                        </div>
+
+                        <div class="account-detail">
+                            <span>Company</span>
+                            <strong>BREVLITH</strong>
+                        </div>
+
+                        <div class="account-detail">
+                            <span>Membership</span>
+                            <strong>BREVLITH Customer</strong>
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="dashboard-panel">
+
+                        <div class="panel-heading">
+                            <h2>Quick access</h2>
+                        </div>
+
+                        <button type="button" class="quick-link" data-page="shop">
+                            <span>Continue shopping</span>
+                            <strong>→</strong>
+                        </button>
+
+                        <button type="button" class="quick-link" data-page="cart">
+                            <span>View your cart</span>
+                            <strong>→</strong>
+                        </button>
+
+                        <a href="mailto:brevlith@gmail.com" class="quick-link">
+                            <span>Contact customer support</span>
+                            <strong>→</strong>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <div class="dashboard-note">
+                    <strong>Welcome to BREVLITH.</strong>
+                    <p>
+                        Your account is ready. Explore our collection and find
+                        products that suit your needs.
+                    </p>
+                </div>
+
+            </section>
+
+
+
+
+            <!-- PAGE 3: SHOPPING CART -->
+            <section class="page cart-page" id="cartPage" hidden>
+
+                <div class="page-title">
+
+                    <div>
+                        <p class="small-heading">YOUR SELECTED PRODUCTS</p>
+                        <h1>Shopping cart</h1>
+                        <p>Review your products before checkout.</p>
+                    </div>
+
+                    <button type="button" class="text-button" data-page="shop">
+                        Continue shopping →
+                    </button>
+
+                </div>
+
+
+
+                <div class="cart-layout">
+
+                    <div class="cart-products">
+
+                        <div class="cart-heading">
+                            <h2>Your items</h2>
+                        </div>
+
+                        <div id="cartItems">
+                            <!-- Cart items will be displayed here -->
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="cart-summary">
+
+                        <h2>Order summary</h2>
+
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <strong id="subtotal">₦0</strong>
+                        </div>
+
+                        <div class="summary-row">
+                            <span>Delivery fee</span>
+                            <strong id="deliveryFee">₦0</strong>
+                        </div>
+
+                        <div class="summary-divider"></div>
+
+                        <div class="summary-total">
+                            <span>Total</span>
+                            <strong id="totalPrice">₦0</strong>
+                        </div>
+
+                        <button type="button" id="checkoutButton" class="primary-button full-button">
+                            Proceed to checkout
+                            →
+                        </button>
+
+                        <p class="checkout-note">
+                            Demo checkout only. No real payment will be collected.
+                        </p>
+
+                        <div class="secure-payment">
+                            <span>◆</span>
+                            Secure shopping experience
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+
+
+        <!-- COMPANY FOOTER -->
+        <footer class="site-footer">
+
+            <div class="footer-brand">
+
+                <div class="brand">
+                    <span class="logo-mark">B</span>
+                    <span class="brand-name">BREVLITH</span>
+                </div>
+
+                <p>
+                    Technology for the way you live.
+                    Discover more. Experience better.
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h3>Company</h3>
+
+                <p>Founder: Ekeocha David C.</p>
+                <p>Company: BREVLITH</p>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h3>Contact support</h3>
+
+                <a href="mailto:brevlith@gmail.com">
+                    brevlith@gmail.com
+                </a>
+
+                <a href="tel:0913777181">
+                    0913777181
+                </a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h3>Follow BREVLITH</h3>
+
+                <a href="https://www.tiktok.com/@brevlith" target="_blank">
+                    TikTok: BREVLITH
+                </a>
+
+                <a href="https://www.instagram.com/brevlith/" target="_blank">
+                    Instagram: BREVLITH
+                </a>
+
+            </div>
+
+
+
+            <div class="footer-bottom">
+                <p>© 2026 BREVLITH. All rights reserved.</p>
+                <p>Technology. Access. Innovation.</p>
+            </div>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BREVLITH Tech School</title>
+    <link rel="stylesheet" href="school.css">
+</head>
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo" data-page="home">
+                <span class="logo-icon">B</span>
+                <span>
+                    BREVLITH
+                    <small>TECH SCHOOL</small>
+                </span>
+            </a>
+
+            <div class="nav-links">
+                <button data-page="home">Home</button>
+                <button data-page="courses">Courses</button>
+                <button data-page="about">About</button>
+                <button data-page="values">Our Values</button>
+                <button data-page="dashboard">Dashboard</button>
+                <button data-page="portal" class="login-btn">Portal</button>
+            </div>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- HOME PAGE -->
+    <section class="page active" id="home">
+
+        <div class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">BREVLITH TECH SCHOOL</p>
+
+                <h1>Knowledge.<br>
+                    Innovation.<br>
+                    <span>Excellence.</span>
+                </h1>
+
+                <p>
+                    Learn practical technology skills, develop your
+                    abilities and prepare yourself for opportunities
+                    in the digital world.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="primary-btn" data-page="courses">
+                        Explore Courses
+                    </button>
+
+                    <button class="outline-btn" data-page="portal">
+                        Join BREVLITH
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-image-content">
+                    <span class="big-b">B</span>
+                    <h2>Build your future<br>in technology.</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-heading">
+                <p class="eyebrow">WHAT WE OFFER</p>
+                <h2>Skills for the digital world</h2>
+                <p>Explore practical courses designed to help you grow.</p>
+            </div>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+                    <div class="course-icon">&lt;/&gt;</div>
+                    <h3>Web Development</h3>
+                    <p>Learn how to build websites using HTML, CSS and JavaScript.</p>
+                    <button class="text-btn" data-page="courses">Learn More →</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">⚙</div>
+                    <h3>Automation</h3>
+                    <p>Learn Python and automate repetitive digital tasks.</p>
+                    <button class="text-btn" data-page="courses">Learn More →</button>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">◇</div>
+                    <h3>Cybersecurity</h3>
+                    <p>Understand digital security and online protection.</p>
+                    <button class="text-btn" data-page="courses">Learn More →</button>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="callout">
+            <h2>Ready to begin your journey?</h2>
+            <p>Take the first step towards learning a new skill.</p>
+            <button class="primary-btn" data-page="portal">Register Today</button>
+        </div>
+
+    </section>
+
+
+    <!-- COURSES PAGE -->
+    <section class="page" id="courses">
+
+        <div class="page-heading">
+            <p class="eyebrow">OUR PROGRAMMES</p>
+            <h1>Explore Our Courses</h1>
+            <p>Practical skills. Structured learning. Affordable programmes.</p>
+        </div>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+                <div class="course-icon">&lt;/&gt;</div>
+                <h3>Web Development</h3>
+                <p>HTML, CSS, JavaScript and responsive website development.</p>
+                <div class="course-info">
+                    <span>Duration: 8 weeks</span>
+                    <strong>₦50,000</strong>
+                </div>
+                <button class="primary-btn enroll-btn" data-course="Web Development">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">⚙</div>
+                <h3>Python Automation</h3>
+                <p>Python programming, scripts and workflow automation.</p>
+                <div class="course-info">
+                    <span>Duration: 6 weeks</span>
+                    <strong>₦45,000</strong>
+                </div>
+                <button class="primary-btn enroll-btn" data-course="Python Automation">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">◇</div>
+                <h3>Cybersecurity</h3>
+                <p>Security fundamentals, threats, networking and protection.</p>
+                <div class="course-info">
+                    <span>Duration: 8 weeks</span>
+                    <strong>₦60,000</strong>
+                </div>
+                <button class="primary-btn enroll-btn" data-course="Cybersecurity">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">▥</div>
+                <h3>Data Science</h3>
+                <p>Data analysis, Python, visualisation and interpretation.</p>
+                <div class="course-info">
+                    <span>Duration: 8 weeks</span>
+                    <strong>₦55,000</strong>
+                </div>
+                <button class="primary-btn enroll-btn" data-course="Data Science">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">✦</div>
+                <h3>UI/UX Design</h3>
+                <p>Learn user interfaces, design principles and user experience.</p>
+                <div class="course-info">
+                    <span>Duration: 6 weeks</span>
+                    <strong>₦45,000</strong>
+                </div>
+                <button class="primary-btn enroll-btn" data-course="UI/UX Design">
+                    Enroll Now
+                </button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">☁</div>
+                <h3>Cloud Computing</h3>
+                <p>Introduction to cloud platforms and modern infrastructure.</p>
+                <div class="course-info">
+                    <span>Duration: 8 weeks</span>
+                    <strong>₦65,000</strong>
+                </div>
+                <button class="primary-btn enroll-btn" data-course="Cloud Computing">
+                    Enroll Now
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOGIN AND SIGNUP PAGE -->
+    <section class="page" id="portal">
+
+        <div class="portal-container">
+
+            <div class="portal-intro">
+                <span class="logo-icon">B</span>
+                <h1>Welcome to BREVLITH</h1>
+                <p>Knowledge. Innovation. Excellence.</p>
+                <p>Access your learning journey or create your student account.</p>
+            </div>
+
+            <div class="portal-box">
+
+                <div class="portal-tabs">
+                    <button id="loginTab" class="tab-btn active">Login</button>
+                    <button id="signupTab" class="tab-btn">Sign Up</button>
+                </div>
+
+                <!-- LOGIN FORM -->
+                <form id="loginForm">
+
+                    <h2>Welcome Back</h2>
+                    <p>Login to access your student dashboard.</p>
+
+                    <label>Email Address</label>
+                    <input type="email" id="loginEmail"
+                        placeholder="Enter your email" required>
+
+                    <label>Password</label>
+                    <input type="password" id="loginPassword"
+                        placeholder="Enter your password" required>
+
+                    <button type="submit" class="primary-btn full-btn">
+                        Login
+                    </button>
+
+                    <p id="loginMessage" class="form-message"></p>
+
+                </form>
+
+                <!-- SIGNUP FORM -->
+                <form id="signupForm" class="hidden">
+
+                    <h2>Create Account</h2>
+                    <p>Register as a BREVLITH student.</p>
+
+                    <label>Full Name</label>
+                    <input type="text" id="signupName"
+                        placeholder="Enter your full name" required>
+
+                    <label>Email Address</label>
+                    <input type="email" id="signupEmail"
+                        placeholder="Enter your email" required>
+
+                    <label>Password</label>
+                    <input type="password" id="signupPassword"
+                        placeholder="Create a password" required minlength="6">
+
+                    <label>Select Course</label>
+                    <select id="signupCourse" required>
+                        <option value="">Choose a course</option>
+                        <option>Web Development</option>
+                        <option>Python Automation</option>
+                        <option>Cybersecurity</option>
+                        <option>Data Science</option>
+                        <option>UI/UX Design</option>
+                        <option>Cloud Computing</option>
+                    </select>
+
+                    <button type="submit" class="primary-btn full-btn">
+                        Create Account
+                    </button>
+
+                    <p id="signupMessage" class="form-message"></p>
+
+                </form>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- STUDENT DASHBOARD -->
+    <section class="page" id="dashboard">
+
+        <div class="dashboard-container">
+
+            <div class="dashboard-heading">
+                <p class="eyebrow">STUDENT PORTAL</p>
+                <h1 id="studentWelcome">Welcome back, Student.</h1>
+                <p>Here's a simple overview of your learning progress.</p>
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Courses Enrolled</p>
+                    <h2 id="courseCount">3</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Attendance</p>
+                    <h2>92%</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Quiz Average</p>
+                    <h2>85%</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed Lessons</p>
+                    <h2>12</h2>
+                </div>
+
+            </div>
+
+            <div class="learning-section">
+
+                <h2>My Courses</h2>
+
+                <div class="learning-card">
+
+                    <div class="learning-info">
+                        <h3>Web Development</h3>
+                        <p>HTML, CSS and JavaScript</p>
+                    </div>
+
+                    <div class="progress-area">
+                        <div class="progress-text">
+                            <span>Course Progress</span>
+                            <span>70%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:70%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="learning-card">
+
+                    <div class="learning-info">
+                        <h3>Python Automation</h3>
+                        <p>Python and task automation</p>
+                    </div>
+
+                    <div class="progress-area">
+                        <div class="progress-text">
+                            <span>Course Progress</span>
+                            <span>45%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:45%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="learning-card">
+
+                    <div class="learning-info">
+                        <h3>Cybersecurity</h3>
+                        <p>Security and digital protection</p>
+                    </div>
+
+                    <div class="progress-area">
+                        <div class="progress-text">
+                            <span>Course Progress</span>
+                            <span>20%</span>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width:20%"></div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="notice">
+                <h3>Upcoming Assessment</h3>
+                <p>JavaScript Fundamentals Quiz</p>
+                <span>December 5, 2026</span>
+            </div>
+
+            <button class="outline-btn" id="logoutBtn">Logout</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- VALUES AND RULES PAGE -->
+    <section class="page" id="values">
+
+        <div class="page-heading">
+            <p class="eyebrow">OUR FOUNDATION</p>
+            <h1>What BREVLITH Stands For</h1>
+            <p>Our values shape the way we teach, learn and grow.</p>
+        </div>
+
+        <div class="values-grid">
+
+            <div class="value-card">
+                <h2>01</h2>
+                <h3>Excellence</h3>
+                <p>We encourage students to give their best and take pride in the quality of their work.</p>
+            </div>
+
+            <div class="value-card">
+                <h2>02</h2>
+                <h3>Integrity</h3>
+                <p>We believe in honesty, original work and responsible use of technology.</p>
+            </div>
+
+            <div class="value-card">
+                <h2>03</h2>
+                <h3>Innovation</h3>
+                <p>We promote curiosity, creativity and the courage to solve problems differently.</p>
+            </div>
+
+            <div class="value-card">
+                <h2>04</h2>
+                <h3>Discipline</h3>
+                <p>We believe consistency, time management and commitment are essential for success.</p>
+            </div>
+
+            <div class="value-card">
+                <h2>05</h2>
+                <h3>Growth</h3>
+                <p>We encourage continuous learning, improvement and openness to new ideas.</p>
+            </div>
+
+            <div class="value-card">
+                <h2>06</h2>
+                <h3>Respect</h3>
+                <p>We maintain an environment where students and instructors treat one another with dignity.</p>
+            </div>
+
+        </div>
+
+        <div class="rules-section">
+
+            <h2>Our Student Rules</h2>
+            <p>Every student is expected to uphold the standards of BREVLITH Tech School.</p>
+
+            <ol>
+                <li>Attend scheduled classes and maintain a responsible attendance record.</li>
+                <li>Submit assignments before their deadlines.</li>
+                <li>Do not cheat, plagiarise or submit another person's work as your own.</li>
+                <li>Respect instructors, classmates and school staff.</li>
+                <li>Do not misuse school resources or learning platforms.</li>
+                <li>Maintain appropriate conduct during online classes.</li>
+                <li>Follow instructions and take responsibility for your learning.</li>
+                <li>Repeated violations may result in disciplinary action.</li>
+            </ol>
+
+        </div>
+
+        <div class="welcome-note">
+            <h2>To Every Future BREVLITH Student</h2>
+
+            <p>
+                Welcome to a journey of learning, growth and discovery.
+                Your background does not determine how far you can go.
+                What matters is your willingness to learn, your discipline
+                and your determination to keep moving forward.
+            </p>
+
+            <p>
+                There will be difficult lessons, mistakes and moments of
+                uncertainty. Do not allow them to discourage you.
+                Stay curious, remain consistent and give yourself room
+                to improve.
+            </p>
+
+            <h3>We wish you success in your journey.</h3>
+            <p><strong>— BREVLITH Tech School</strong></p>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT PAGE -->
+    <section class="page" id="about">
+
+        <div class="page-heading">
+            <p class="eyebrow">ABOUT BREVLITH</p>
+            <h1>Building Skills.<br>Creating Opportunities.</h1>
+        </div>
+
+        <div class="about-content">
+
+            <div class="about-card">
+                <h2>Our Mission</h2>
+                <p>
+                    To provide accessible and practical technology education
+                    that empowers individuals to develop valuable digital
+                    skills and confidently pursue opportunities in technology.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h2>Our Vision</h2>
+                <p>
+                    To become a trusted learning institution recognised for
+                    developing skilled, disciplined and innovative individuals
+                    capable of contributing to the digital world.
+                </p>
+            </div>
+
+            <div class="founder-card">
+                <p class="eyebrow">FOUNDER</p>
+                <h2>Ekeocha David C.</h2>
+                <p>
+                    BREVLITH was founded with a vision to encourage learning,
+                    innovation and personal development through technology.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-content">
+
+            <div>
+                <a href="#" class="logo footer-logo" data-page="home">
+                    <span class="logo-icon">B</span>
+                    <span>
+                        BREVLITH
+                        <small>TECH SCHOOL</small>
+                    </span>
+                </a>
+
+                <p>Knowledge. Innovation. Excellence.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <button data-page="home">Home</button>
+                <button data-page="courses">Courses</button>
+                <button data-page="about">About Us</button>
+                <button data-page="values">Our Values</button>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>Email: brevlith@gmail.com</p>
+                <p>Phone: 0913777181</p>
+                <p>TikTok: BREVLITH</p>
+                <p>Instagram: BREVLITH</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 BREVLITH Tech School. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
