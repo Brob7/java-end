@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+}
+
+.clock-container {
+    width: 95%;
+    max-width: 1000px;
+    min-height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+
+    background: linear-gradient(
+        135deg,
+        #7186d5,
+        #a38bb8,
+        #c58eae
+    );
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.digital-clock {
+    width: 90%;
+    background-color: #080808;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 55px 30px;
+    border-radius: 5px;
+    gap: 20px;
+}
+
+.clock-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.number {
+    font-size: clamp(35px, 6vw, 65px);
+    font-weight: 300;
+    font-family: Arial, sans-serif;
+    color: #f5f5f5;
+}
+
+.label {
+    margin-top: 10px;
+    font-size: 10px;
+    color: #555555;
+}
+
+.colon {
+    font-size: 30px;
+    color: #555555;
+    align-self: flex-start;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    .clock-container {
+        min-height: 400px;
+        padding: 20px;
+    }
+
+    .digital-clock {
+        width: 100%;
+        gap: 8px;
+        padding: 35px 12px;
+    }
+
+    .number {
+        font-size: 30px;
+    }
+
+    .colon {
+        font-size: 22px;
+        margin-top: 8px;
+    }
+
+    .label {
+        font-size: 8px;
+        margin-top: 8px;
+    }
+}
