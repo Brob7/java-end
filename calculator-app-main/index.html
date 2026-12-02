@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="1">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Calculator app</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <main class="calc">
+    <header class="calc__header">
+      <h1 class="calc__title">calc</h1>
+
+      <div class="theme">
+        <span class="theme__label">Theme</span>
+        <fieldset class="switch">
+          <legend class="sr-only">Choose a colour theme</legend>
+
+          <div class="switch__nums" aria-hidden="true">
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+          </div>
+
+          <div class="switch__track">
+            <input type="radio" name="theme" id="theme-1" value="1" aria-label="Theme 1">
+            <input type="radio" name="theme" id="theme-2" value="2" aria-label="Theme 2">
+            <input type="radio" name="theme" id="theme-3" value="3" aria-label="Theme 3">
+            <span class="switch__thumb" aria-hidden="true"></span>
+          </div>
+        </fieldset>
+      </div>
+    </header>
+
+    <section class="screen" aria-label="Calculator display">
+      <output class="screen__value" id="display" aria-live="polite">0</output>
+    </section>
+
+    <section class="keypad" id="keypad" aria-label="Calculator keys">
+      <button class="key key--num" data-num="7" data-key="7">7</button>
+      <button class="key key--num" data-num="8" data-key="8">8</button>
+      <button class="key key--num" data-num="9" data-key="9">9</button>
+      <button class="key key--sec" data-action="del" data-key="Backspace" aria-label="Delete last digit">DEL</button>
+
+      <button class="key key--num" data-num="4" data-key="4">4</button>
+      <button class="key key--num" data-num="5" data-key="5">5</button>
+      <button class="key key--num" data-num="6" data-key="6">6</button>
+      <button class="key key--num" data-op="+" data-key="+" aria-label="Plus">+</button>
+
+      <button class="key key--num" data-num="1" data-key="1">1</button>
+      <button class="key key--num" data-num="2" data-key="2">2</button>
+      <button class="key key--num" data-num="3" data-key="3">3</button>
+      <button class="key key--num" data-op="-" data-key="-" aria-label="Minus">-</button>
+
+      <button class="key key--num" data-dot data-key=". ," aria-label="Decimal point">.</button>
+      <button class="key key--num" data-num="0" data-key="0">0</button>
+      <button class="key key--num" data-op="/" data-key="/" aria-label="Divide">/</button>
+      <button class="key key--num" data-op="*" data-key="* x X" aria-label="Multiply">x</button>
+
+      <button class="key key--sec key--wide" data-action="reset" data-key="Escape Delete">RESET</button>
+      <button class="key key--eq key--wide" data-action="equals" data-key="Enter =" aria-label="Equals">=</button>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </footer>
+</body>
+
+</html>
